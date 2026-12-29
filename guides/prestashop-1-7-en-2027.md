@@ -6,7 +6,7 @@
 
 Où en sont les versions, les trois options possibles, et ce qu'il faut préparer avant de demander des devis.
 
-*Pierre-Arthur Demengel, développeur e-commerce à Metz.*
+*Pierre-Arthur Demengel, développeur e-commerce à Strasbourg.*
 
 ---
 
