@@ -1,0 +1,15 @@
+{
+  "title": "Guides e-commerce Sylius 2027 : migration Magento 2 et PrestaShop vers Sylius, intégration ERP, Sylius 2, facture électronique",
+  "upload_type": "presentation",
+  "description": "<p>Huit guides en français, sous forme de diaporamas (HTML et PDF) et de texte, pour les dirigeants et équipes e-commerce : quitter Magento 2 en 2027, migrer de PrestaShop vers Sylius, relier un ERP à Sylius (Odoo, Sage, Business Central, Cegid, SAP Business One, Exact Online), passer de Sylius 1.14 à Sylius 2, PrestaShop 1.7 en 2027, agent IA sur une boutique Sylius, facturation électronique en France (calendrier 2026-2027, e-reporting) et en Belgique (Peppol).</p><p>Auteur : Pierre-Arthur Demengel, développeur Symfony et Sylius indépendant à Strasbourg (https://creation-site-pro.fr). Version en ligne : https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/</p>",
+  "creators": [{ "name": "Demengel, Pierre-Arthur" }],
+  "license": "cc-by-4.0",
+  "language": "fra",
+  "keywords": ["Sylius", "Sylius 2", "Magento 2", "Adobe Commerce", "PrestaShop", "ERP", "Odoo", "Symfony", "e-commerce", "migration", "facturation électronique", "Peppol"],
+  "related_identifiers": [
+    { "identifier": "https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/", "relation": "isIdenticalTo", "scheme": "url" },
+    { "identifier": "https://creation-site-pro.fr/migration-magento-sylius", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://creation-site-pro.fr/migration-prestashop-sylius", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://creation-site-pro.fr/integration-erp-sylius", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
