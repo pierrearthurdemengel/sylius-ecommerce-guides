@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "Pour citer ces guides, merci d'utiliser ces métadonnées."
+doi: 10.5281/zenodo.25768557
 title: "Guides e-commerce Sylius 2027"
 authors:
   - family-names: Demengel

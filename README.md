@@ -1,5 +1,7 @@
 # Guides e-commerce Sylius 2027
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768557.svg)](https://doi.org/10.5281/zenodo.25768557)
+
 Guides pratiques pour les dirigeants et les équipes e-commerce qui envisagent **Sylius** : quitter Magento 2 ou PrestaShop, relier un ERP à Sylius 2, passer de Sylius 1.14 à Sylius 2, ajouter un agent IA à une boutique Sylius.
 
 Chaque guide existe en trois formats : texte (Markdown, lisible ici), diaporama HTML et PDF. Les faits sont datés et sourcés ; aucune migration ni intégration n'est revendiquée sans avoir été faite.
