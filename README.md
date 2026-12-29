@@ -12,6 +12,8 @@ Chaque guide existe en trois formats : texte (Markdown, lisible ici), diaporama 
 | [Sylius 1.14 vers Sylius 2 : la checklist 2027](guides/sylius-2-checklist-2027.md) | 11 | [diaporama](https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/decks/sylius-2-checklist-2027.html) · [PDF](pdf/sylius-2-checklist-2027.pdf) |
 | [PrestaShop 1.7 en 2027 : mettre à jour, migrer ou changer de plateforme ?](guides/prestashop-1-7-en-2027.md) | 8 | [diaporama](https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/decks/prestashop-1-7-en-2027.html) · [PDF](pdf/prestashop-1-7-en-2027.pdf) |
 | [Agent IA sur une boutique Sylius : l'état des lieux 2027](guides/agent-ia-sylius-2027.md) | 9 | [diaporama](https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/decks/agent-ia-sylius-2027.html) · [PDF](pdf/agent-ia-sylius-2027.pdf) |
+| [Facturation électronique et e-commerce : ce qui change en 2027](guides/facturation-electronique-ecommerce-2027.md) | 10 | [diaporama](https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/decks/facturation-electronique-ecommerce-2027.html) · [PDF](pdf/facturation-electronique-ecommerce-2027.pdf) |
+| [Facture électronique en Belgique : ce que doit faire une boutique en ligne](guides/facture-electronique-belgique-peppol-ecommerce.md) | 10 | [diaporama](https://pierrearthurdemengel.github.io/sylius-ecommerce-guides/decks/facture-electronique-belgique-peppol-ecommerce.html) · [PDF](pdf/facture-electronique-belgique-peppol-ecommerce.pdf) |
 
 ## English summary
 
