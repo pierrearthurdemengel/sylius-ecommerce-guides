@@ -1,0 +1,31 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>PrestaShop 1.7 en 2027 : mettre à jour, migrer ou changer de plateforme ?</title><style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #f3ece2; background: #16130f; }
+section { width: 1280px; height: 720px; padding: 64px 88px; position: relative; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+section::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 12px; background: linear-gradient(#c08a4e, #7a5430); }
+.k { font-size: 18px; letter-spacing: 4px; text-transform: uppercase; color: #c08a4e; margin-bottom: 18px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.1; margin: 0 0 24px; }
+h2 { font-family: Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.15; margin: 0 0 28px; }
+p, li { font-size: 24px; line-height: 1.45; color: #e4dbcf; }
+ul, ol { margin: 0; padding-left: 28px; }
+li { margin-bottom: 10px; }
+.big { font-family: Georgia, serif; font-size: 96px; color: #c08a4e; line-height: 1; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 8px; }
+.card { background: #221d17; padding: 26px; border-top: 3px solid #c08a4e; }
+.card p { font-size: 20px; margin: 10px 0 0; }
+table { border-collapse: collapse; width: 100%; font-size: 19px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #3a322a; vertical-align: top; color: #e4dbcf; }
+th { color: #c08a4e; font-weight: 400; text-transform: uppercase; font-size: 15px; letter-spacing: 2px; }
+code { font-family: Consolas, monospace; font-size: 0.85em; color: #f3ece2; background: #2a241d; padding: 2px 6px; }
+.foot { position: absolute; left: 88px; right: 88px; bottom: 30px; font-size: 15px; color: #8f8478; display: flex; justify-content: space-between; }
+.src { font-size: 16px; color: #8f8478; margin-top: auto; }
+a { color: #e0b27c; }
+</style></head><body><section><div class="k">PrestaShop · 2027</div><h1>PrestaShop 1.7 en 2027&nbsp;: mettre à jour, migrer ou changer&nbsp;?</h1><p>Où en sont les versions, les trois options possibles, et ce qu'il faut préparer avant de demander des devis.</p><p class="src">Pierre-Arthur Demengel, développeur e-commerce à Metz.</p><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>1/8</span></div></section>
+<section><div class="k">Le constat</div><h2>PrestaShop 1.7 ne reçoit plus de correctifs depuis juin 2025</h2><ul><li>La maintenance de la 1.7 s'est arrêtée à la sortie de PrestaShop 9.0.0, le 10 juin 2025.</li><li>Dernière version publiée&nbsp;: 1.7.8.11, le 2 janvier 2024.</li><li>La boutique continue de vendre, mais une faille découverte aujourd'hui n'aura pas de correctif officiel.</li></ul><p class="src">Sources&nbsp;: annonces du projet PrestaShop et versions publiées sur GitHub.</p><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>2/8</span></div></section>
+<section><div class="k">Les versions</div><h2>Où en est PrestaShop fin 2026</h2><table><tr><th>Version</th><th>Statut</th></tr><tr><td>1.7</td><td>Plus maintenue (dernière version 1.7.8.11)</td></tr><tr><td>8.2</td><td>Support étendu&nbsp;: seulement les bogues critiques et la sécurité, jusqu'à la sortie de PrestaShop 10</td></tr><tr><td>9.x</td><td>Branche active&nbsp;: 9.2.0 publiée le 30 septembre 2026</td></tr></table><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>3/8</span></div></section>
+<section><div class="k">Option 1</div><h2>Passer à PrestaShop 9</h2><ul><li>Le choix naturel si la boutique vous convient.</li><li>Le travail porte surtout sur le thème et les modules&nbsp;: chacun doit exister en version compatible, sinon il faut le remplacer.</li><li>Prévoir la montée de PHP sur le serveur.</li><li>Tester sur une copie de la boutique avant la mise en ligne.</li></ul><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>4/8</span></div></section>
+<section><div class="k">Option 2</div><h2>Une étape par PrestaShop 8.2</h2><ul><li>Réduit le risque d'un grand saut.</li><li>Mais c'est une étape courte&nbsp;: la 8.2 ne reçoit plus que les correctifs critiques.</li><li>PrestaShop 8 recommande PHP 8.1, qui n'a plus de correctifs de sécurité depuis fin 2025.</li></ul><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>5/8</span></div></section>
+<section><div class="k">Option 3</div><h2>Changer de plateforme, seulement si PrestaShop vous bloque</h2><ul><li>Tarifs négociés, B2B, logistique ou ERP qui demandent sans cesse des contournements.</li><li>Pour une boutique proche du standard, rester sur PrestaShop est souvent le meilleur rapport effort et résultat.</li></ul><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>6/8</span></div></section>
+<section><div class="k">Avant les devis</div><h2>La liste à préparer</h2><ol><li>Vos modules, avec leur version.</li><li>Votre thème, et s'il a été modifié.</li><li>Les modifications faites dans le code.</li><li>La version de PHP de votre hébergement.</li><li>Qui détient les accès&nbsp;: domaine, hébergement, administration.</li></ol><p>Sans cette liste, deux devis ne parlent pas de la même chose.</p><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>7/8</span></div></section>
+<section><div class="k">Pour aller plus loin</div><h2>Savoir ce que votre outil vous coûte vraiment</h2><p>Je pars de votre budget, tous les accès restent à votre nom, et le premier diagnostic est offert.</p><p>Audit de boutique&nbsp;: <a href="https://creation-site-pro.fr/audit-boutique?utm_source=github&amp;utm_campaign=prestashop-2027">creation-site-pro.fr/audit-boutique</a></p><div class="foot"><span>Pierre-Arthur Demengel · développeur e-commerce · novembre 2026</span><span>8/8</span></div></section></body></html>
